@@ -1,0 +1,15 @@
+{
+  "name": "tasknova-ai-backend",
+  "version": "1.0.0",
+  "description": "Secure API proxy for TaskNova NVIDIA integrations",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1"
+  }
+}
